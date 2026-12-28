@@ -27,7 +27,8 @@
  .Logo{
     flex-shrink: 0;
     width: 100px;
-    height: 30px;
+    height: auto;
+    object-fit: contain;
     display: flex;
     align-items: center;
     cursor: pointer;
