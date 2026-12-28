@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Play, Info } from "lucide-react";
-import NetflixBannerLogo from "../../assets/image/logo.png";
+import BannerLogo from "../../assets/image/logo.png";
 import styles from "./Banner.module.css";
 import { movieInstance } from "../../Utility/MovieInstance";
 import requests from "../../Utility/requestURLs";
@@ -10,11 +10,11 @@ const BANNER_BASE = "https://image.tmdb.org/t/p/original";
 function Banner() {
   const [movie, setMovie] = useState(null);
 
-  // from TMDB one Netflix Original film
+  // from TMDB one featured show
   useEffect(() => {
     async function fetchBanner() {
       try {
-        const res = await movieInstance.get(requests.fetchNetflixOriginals);
+        const res = await movieInstance.get(requests.fetchOriginals);
         const results = res.data.results;
         setMovie(results[Math.floor(Math.random() * results.length)]);
       } catch (error) {
@@ -37,16 +37,16 @@ function Banner() {
       }
     >
       <div className={styles.contents}>
-        {/* netflix image */}
+        {/* logo image */}
         <img
           className={styles.logoImg}
-          src={NetflixBannerLogo}
-          alt="Netflix-logo"
+          src={BannerLogo}
+          alt="Movie Card logo"
         />
 
         {/* title */}
         <h1 className={styles.title}>
-          {movie?.title || movie?.name || movie?.original_name || "Netflix"}
+          {movie?.title || movie?.name || movie?.original_name || "Movie Card"}
         </h1>
 
         {/* description */}

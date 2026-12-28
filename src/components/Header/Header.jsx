@@ -23,7 +23,7 @@ function Header() {
     <header className={`${styles.Header} ${isScrolled ? styles.scrolled : ""}`}>
       <div className={styles.Container}>
         {/* logo */}
-        <img className={styles.Logo} src={logo} alt="Netflix logo" />
+        <img className={styles.Logo} src={logo} alt="Movie Card logo" />
 
         {/* navigation links */}
         <nav className={styles.nav}>

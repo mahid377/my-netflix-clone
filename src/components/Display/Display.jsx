@@ -33,7 +33,7 @@ const Display = () => {
           documentariesRes,
         ] = await Promise.all([
           movieInstance.get(requests.fetchTrending),
-          movieInstance.get(requests.fetchNetflixOriginals),
+          movieInstance.get(requests.fetchOriginals),
           movieInstance.get(requests.fetchTopRatedMovies),
           movieInstance.get(requests.fetchActionMovies),
           movieInstance.get(requests.fetchComedyMovies),
@@ -62,8 +62,8 @@ const Display = () => {
 
   return (
     <div className={styles.mainWrapper}>
-      <SlideShow title="Netflix Trending" movies={movies.trending} />
-      <SlideShow title="Netflix Originals" movies={movies.originals} />
+      <SlideShow title="Trending Now" movies={movies.trending} />
+      <SlideShow title="Featured Series" movies={movies.originals} />
       <SlideShow title="Top Rated Movies" movies={movies.topRatedMovies} />
       <SlideShow title="Action Movies" movies={movies.actionMovies} />
       <SlideShow title="Comedy Movies" movies={movies.comedyMovies} />

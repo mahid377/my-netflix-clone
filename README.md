@@ -1,4 +1,4 @@
-# Netflix Clone
+# Movie Card
 
 React + Vite + TMDB API
 

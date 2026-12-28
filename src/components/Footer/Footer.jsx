@@ -41,7 +41,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="copy-write">&copy; 1997-2026 Netflix, Inc.</div>
+        <div className="copy-write">Movie Card &middot; Student practice project. Not affiliated with Netflix. Movie data from TMDB.</div>
       </div>
     </div>
   );
